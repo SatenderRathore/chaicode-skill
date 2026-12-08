@@ -1,0 +1,17 @@
+{
+    "name": "chaicode-marketplace",
+    "owner": {
+        "name": "Satender Rathore"
+    },
+    "metadata": {
+        "description": "Marketplace for Chaicode skills"
+    },
+    "plugins": [
+        {
+            "name": "chaicode",
+            "source": "./",
+            "description": "Chaicode Skill",
+            "skills": ["./skills"]
+        }
+    ]
+}
